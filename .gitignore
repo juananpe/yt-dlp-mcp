@@ -15,6 +15,9 @@ env/
 # IDE
 .vscode/
 .idea/
+
+# Local MCP configuration (contains machine-specific absolute paths)
+.mcp.json
 *.swp
 *.swo
 
